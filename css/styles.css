@@ -1,0 +1,147 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  display: flex;
+  background: #F9FAFB;
+  color: #111827;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 70px;
+  background: #1E3A8A;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.sidebar .logo {
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.sidebar nav a {
+  display: block;
+  margin: 1rem 0;
+  font-size: 1.5rem;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.sidebar nav a:hover {
+  color: #F59E0B;
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 1rem;
+  background: #fff;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.topbar .user {
+  margin-right: 1rem;
+  font-weight: bold;
+}
+
+.logout {
+  background: #2563EB;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.logout:hover {
+  background: #1E3A8A;
+}
+
+/* Contenido */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.welcome {
+  padding: 2rem;
+  background: #fff;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.welcome h1 {
+  font-size: 1.5rem;
+  color: #1E3A8A;
+}
+
+/* Grid de tarjetas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #E5E7EB;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 500;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Dashboard */
+.dashboard {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+}
+
+.calendar, .stats {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid #E5E7EB;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.stat {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2563EB;
+}
+
+.stat span {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: normal;
+  color: #6B7280;
+}
